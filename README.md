@@ -5,7 +5,7 @@ A 24-door advent calendar you build in the browser and send as a single link. No
 ## Publish on GitHub Pages
 1. Create a new public repo (e.g. `advent-calendar`) and upload `index.html`, `style.css`, `app.js` and `.nojekyll`.
 2. Repo **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
-3. After a minute your site is live at `https://<your-username>.github.io/advent-calendar/`.
+3. After a minute your site is live at `https://Mihir-upadhyay.github.io/Advent-calendar/`.
 4. Open it, fill in the doors, press **Send**, and copy the link.
 
 ## How the link works
